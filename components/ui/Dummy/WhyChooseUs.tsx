@@ -84,6 +84,7 @@ export default function WhyChooseUs() {
               {/* Title */}
               <h3 className="heading-3 mb-3">
                 {item.title}
+                {item.title}
               </h3>
 
               {/* Description */}
